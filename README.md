@@ -1,4 +1,4 @@
-# Clase 10 — Maps y evaluación perezosa
+# Ejercicio 10 — Maps y evaluación perezosa
 
 Fundamentos de Programación Funcional y Concurrente
 Escuela de Ingeniería de Sistemas y Computación, Universidad del Valle
